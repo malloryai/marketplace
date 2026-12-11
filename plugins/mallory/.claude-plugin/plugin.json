@@ -1,7 +1,7 @@
 {
   "name": "mallory",
-  "version": "1.4.0",
-  "description": "Threat intelligence research, briefings, tabletop exercises, and standalone supply-chain scans.",
+  "version": "1.5.0",
+  "description": "Mallory threat intelligence in Claude: the Mallory MCP server with sign-in, plus skills for research, briefings, tabletop exercises, and supply-chain scans.",
   "author": {
     "name": "Mallory",
     "email": "hello@mallory.ai",
@@ -27,6 +27,7 @@
     "privilege-escalation",
     "threat-hunting",
     "mallory",
-    "tabletop"
+    "tabletop",
+    "mcp"
   ]
 }

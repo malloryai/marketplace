@@ -18,7 +18,14 @@ The repository also includes `.codex-plugin/plugin.json` manifests and a Codex
 catalog at `.agents/plugins/marketplace.json` for adding this repository as a
 Codex marketplace.
 
-Use Python 3.10+ in your chosen environment:
+The `mallory` plugin also connects Claude Code to the
+[Mallory MCP server](https://docs.mallory.ai/integrations/mallory-mcp)
+(`https://app.mallory.ai/api/mcp`). It needs no API key: after installing, run
+`/mcp`, select the Mallory server and choose **Authenticate** to sign in with your
+Mallory account in the browser. If you already added that server by hand, remove
+your copy (`claude mcp remove mallory`) so the tools don't appear twice.
+
+The skills use the Python SDK with an API key. Use Python 3.10+ in your chosen environment:
 
 ```bash
 python -m pip install 'malloryapi==0.4.0'
