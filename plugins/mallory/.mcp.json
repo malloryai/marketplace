@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "mallory": {
-      "type": "http",
-      "url": "https://app.mallory.ai/api/mcp"
-    }
-  }
-}

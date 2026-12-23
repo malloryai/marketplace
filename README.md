@@ -22,8 +22,11 @@ The `mallory` plugin also connects Claude Code to the
 [Mallory MCP server](https://docs.mallory.ai/integrations/mallory-mcp)
 (`https://app.mallory.ai/api/mcp`). It needs no API key: after installing, run
 `/mcp`, select the Mallory server and choose **Authenticate** to sign in with your
-Mallory account in the browser. If you already added that server by hand, remove
-your copy (`claude mcp remove mallory`) so the tools don't appear twice.
+Mallory account in the browser. If you already added that server by hand, Claude
+Code keeps your entry and skips the plugin's copy as a duplicate, so nothing
+changes. To use the plugin's entry instead, remove yours
+(`claude mcp remove mallory`). The server is declared in the Claude manifest
+only, so a Codex install of `mallory` does not add it.
 
 The skills use the Python SDK with an API key. Use Python 3.10+ in your chosen environment:
 
